@@ -1,0 +1,8 @@
+{
+  "name": "shatterball",
+  "version-string": "1.0.0",
+  "description": "Brick-breaking arcade game with glass bricks and falling power-ups.",
+  "dependencies": [
+    "sdl2"
+  ]
+}
